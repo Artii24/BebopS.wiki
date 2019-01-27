@@ -1,4 +1,4 @@
-# CrazyS, Crazyflie Simulator
+# To be modified. This is a private draft
 
 ![CrazyS simulation](https://github.com/gsilano/CrazyS/wiki/img/crazyflieHovering.png)
 
