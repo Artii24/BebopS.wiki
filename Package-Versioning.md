@@ -4,7 +4,6 @@ And bloom operates on the repo, hiding the files in the local checkout will not 
 from: [here](http://answers.ros.org/question/60138/bloom-runtimeerror-two-packages-have-different-version-numbers/).
 
 Package versions convension:
-- `2.xx.xx` for ROS indigo (gazebo2)
-- `3.xx.xx` for ROS jade   (gazebo5)
-- `4.xx.xx` for ROS kinetic (gazebo7)
-- `5.xx.xx` for ROS lunar (gazebo7)
+- `0.xx.xx` for ROS kinetic (gazebo7)
+- `1.xx.xx` for ROS lunar (gazebo7)
+- `2.xx.xx` for ROS melodic (gazebo9)
