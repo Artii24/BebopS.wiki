@@ -1,6 +1,6 @@
 # Gazebo
 ## Installation
-Gazebo version 2.2.3 gets directly installed with the `ros-indigo-desktop-full` package.
+Gazebo version 7.x gets directly installed with the `ros-kinetic-desktop-full` package.
 If you want a more recent version you can install it directly according to the documentation on:
 
 http://gazebosim.org/tutorials?tut=install_ubuntu&cat=install
