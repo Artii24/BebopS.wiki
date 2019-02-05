@@ -1,9 +1,9 @@
 **[[Home]]**
 
 **How to add**
-* [[Adding a Camera to CrazyS]]
+* [[Adding a Camera to BebopS]]
 * [[Adding a custom wind field to your world]]
-* [[Adding a IMU to CrazyS]]
+* [[Adding a IMU to BebopS]]
 
 **How to create**
 * [[Creating ROS Plugins for Gazebo]]
@@ -17,13 +17,13 @@
 * [[Generate your own Worlds]]
 
 **How to set**
-* [[Setting up CrazyS as Fixed Wing HiL Simulation (Pixhawk, Mavros, Mavlink, QGC)]]
-* [[Setting up the CrazyS Simulator]]
+* [[Setting up BebopS as Fixed Wing HiL Simulation (Pixhawk, Mavros, Mavlink, QGC)]]
+* [[Setting up the BebopS Simulator]]
 
 **How to develop**
 * [[Include ordering in cpp and header files]]
-* [[Interfacing CrazyS through MATLAB]] 
-* [[Interfacing CrazyS with TravisCI]] 
+* [[Interfacing BebopS through MATLAB]] 
+* [[Interfacing BebopS with TravisCI]] 
 * [[Package Versioning]]
 * [[Software Specifications]]
 * [[Specifying constants and default values]]

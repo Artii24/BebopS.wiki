@@ -1,5 +1,5 @@
 # Extended Wind Plugin
-The existing wind plugin in CrazyS has been extended to allow the use of a custom, static wind field for a given world. This is done by enabling the wind plugin macro in the aircraft base file (e.g., `techpod_base.xacro`, which is found in `CrazyS/rotors_description/urdf`), and feeding it the correct parameters and files. The wind grid and values are generated using the fw_planning wind field downscaling model, and are saved in a text file read by the plugin.
+The existing wind plugin in BebopS has been extended to allow the use of a custom, static wind field for a given world. This is done by enabling the wind plugin macro in the aircraft base file (e.g., `techpod_base.xacro`, which is found in `BebopS/rotors_description/urdf`), and feeding it the correct parameters and files. The wind grid and values are generated using the fw_planning wind field downscaling model, and are saved in a text file read by the plugin.
 
 
 ## Grid specifications
@@ -50,7 +50,7 @@ To visualize the content of the wind field text file, the script `visualize_cust
 
   1. Copy the `visualize_custom_wind_field.py` file into the directory where your .txt file is located.
      
-     [visualize_custom_wind_field.py](https://github.com/gsilano/CrazyS/wiki/files/visualize_custom_wind_field.py) <br>
+     [visualize_custom_wind_field.py](https://github.com/gsilano/BebopS/wiki/files/visualize_custom_wind_field.py) <br>
   
   2. `cd` to .txt file directory.
   
@@ -99,5 +99,5 @@ In brief, the plugin works in distinct steps:
     iv. Publish the wind velocity in a wind speed message.
 
 ## Interpolation scheme
-![Interpolation](https://github.com/gsilano/CrazyS/wiki/img/interpolation.png)
+![Interpolation](https://github.com/gsilano/BebopS/wiki/img/interpolation.png)
 

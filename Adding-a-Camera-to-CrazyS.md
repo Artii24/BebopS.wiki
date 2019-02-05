@@ -1,4 +1,4 @@
-# Adding a Camera to CrazyS
+# Adding a Camera to BebopS
 
 ## Camera Coordinate Frames
 ${camera}_link -> Camera body frame defined w.r.t parent  

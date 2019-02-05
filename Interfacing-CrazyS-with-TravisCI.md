@@ -1,6 +1,6 @@
-In this wiki section is illustrated the employed solution to link the continuous integration (CI) open-source platform [TravisCI](https://travis-ci.org/) with the CrazyS repository. Moreover, it is described the corresponding advantages that a CI system may give when developing a ROS component like CrazyS.
+In this wiki section is illustrated the employed solution to link the continuous integration (CI) open-source platform [TravisCI](https://travis-ci.org/) with the BebopS repository. Moreover, it is described the corresponding advantages that a CI system may give when developing a ROS component like BebopS.
 
-In the Listing below is reported the script used to configure the CrazyS repository with TravisCI. The code is based on an existing [open-source project](https://github.com/felixduvallet/ros-travis-integration) and has been customized to make it compatible with the Kinetic Kame distro of ROS. 
+In the Listing below is reported the script used to configure the BebopS repository with TravisCI. The code is based on an existing [open-source project](https://github.com/felixduvallet/ros-travis-integration) and has been customized to make it compatible with the Kinetic Kame distro of ROS. 
 
  ```
 matrix:
@@ -44,10 +44,10 @@ env:
      - cd ~/catkin_ws/src
      - catkin_init_workspace
      - catkin init
-     - git clone https://github.com/gsilano/CrazyS.git
+     - git clone https://github.com/gsilano/BebopS.git
      - git clone https://github.com/gsilano/mav_comm.git
      - cd ~/catkin_ws/src/mav_comm
-     - git checkout crazys
+     - git checkout BebopS
      - rosdep update
      - cd ~/catkin_ws
      - rosdep install --from-paths src -i
@@ -61,7 +61,7 @@ In order to use TravisCI, a GitHub account and the TravisCI script are all the n
 
 Looking at the listing, the file is split into five main parts: _include_, _language_ and _cache_, _env_, _before install_ and _install_. In the first part, the matrix command tells TravisCI that two machines should be created sequentially. That allows to build and to test the code with different ROS distros (Indigo Igloo and Kinetic Kame, in this case) and OS (Thrusty and Xenial, 14:04 and 16:04 versions of Ubuntu, respectively) through the include command.
 
-The second part, _language_ and _cache_, enables the installing of the required ROS packages (the needed to use CrazyS, as explained in the [README.md file](https://github.com/gsilano/CrazyS/blob/master/README.md)). It allows to customize the environment running in a virtual machine. Finally, the parts env and before install configure all variables (they are used to trigger a build matrix) and system dependencies.
+The second part, _language_ and _cache_, enables the installing of the required ROS packages (the needed to use BebopS, as explained in the [README.md file](https://github.com/gsilano/BebopS/blob/master/README.md)). It allows to customize the environment running in a virtual machine. Finally, the parts env and before install configure all variables (they are used to trigger a build matrix) and system dependencies.
 
 When the process starts, the catkin workspace is build with all the packages under integration (the commands listed in the install section). TravisCI clones the GitHub repository(-ies) into a new virtual environment, and carries out a series of tasks to build and test the code. If one or more of those tasks fails, the build is considered broken. If none of the tasks fails, the build is considered passed, and TravisCI can deploy the code to a web server, or an application host. In particular, the build is considered broken when one or more of its jobs complete with a state that is not passed:
 

@@ -1,11 +1,11 @@
 
-![CrazyS Fixed-Wing Setup](https://github.com/gsilano/CrazyS/wiki/img/fw_rotors.png)
+![BebopS Fixed-Wing Setup](https://github.com/gsilano/BebopS/wiki/img/fw_rotors.png)
 
 
 Getting the fixed-wing HIL simulation framework to run
 ======================================================
 You'll need to install and configure a few things until the framework is running correctly. Here's a description of the steps on Linux Ubuntu 14.04, running on a Lenovo computer.
-Besides ROS and the CrazyS simulator, you will need a ground control station (QGroundControl), as well as the proper hardware (Pixhawk with correct firmware). These instructions assume you are familiar with Git (documentation can be found on https://git-scm.com/doc).
+Besides ROS and the BebopS simulator, you will need a ground control station (QGroundControl), as well as the proper hardware (Pixhawk with correct firmware). These instructions assume you are familiar with Git (documentation can be found on https://git-scm.com/doc).
 
 Installation Instructions
 -------------------------
@@ -38,7 +38,7 @@ Installation Instructions
 
  ```
  cd ~/catkin_ws/src
- git clone -b <branch_name> git@github.com:gsilano/CrazyS.git
+ git clone -b <branch_name> git@github.com:gsilano/BebopS.git
  git clone git@github.com:ethz-asl/mav_comm.git
  git clone git@github.com:ethz-asl/yaml_cpp_catkin.git
  git clone https://github.com/catkin/catkin_simple.git
@@ -129,7 +129,7 @@ Depending on the type of the joystick and the personal preference for operation,
  roslaunch mavros px4.launch fcu_url:=<PX4_telem_address>:921600 gcs_url:=udp://127.0.0.1:14555@127.0.0.1:14560
  ```
 
- Where 'PX4_telem_address' is the device port on which the PX4 is connected (for example, '/dev/ttyUSB1') and the baud rate of 921600 is used for HIL communication. If the MAVROS node is operating properly, the CrazyS GUI should receive a heartbeat message from the PX4 and some functionality should become enabled. The gcs_url sets up a UDP bridge to enable the telemetry data to be used both by mavros and a ground control station - e.g., QGC (14555 is the target host, and 14560 the listening port).
+ Where 'PX4_telem_address' is the device port on which the PX4 is connected (for example, '/dev/ttyUSB1') and the baud rate of 921600 is used for HIL communication. If the MAVROS node is operating properly, the BebopS GUI should receive a heartbeat message from the PX4 and some functionality should become enabled. The gcs_url sets up a UDP bridge to enable the telemetry data to be used both by mavros and a ground control station - e.g., QGC (14555 is the target host, and 14560 the listening port).
 
  4. If wished, open QGC and connect to PX4 via UDP link.
 
@@ -186,7 +186,7 @@ Configuration
 -------------
   1. When opening QGC for the first time, go to File->Settings->MAVLink and uncheck 'Only accept MAVs with the same protocol version'.
 
-  2. Set up the necessary communication link. Go to File->Manage Communication Links, and click 'Add'. We are going to connect to the telemetry data used by MAVROS using its built-in UDP bridge as explained in the CrazyS Fixed-wing Aircraft Usage section, point 3 of the HIL usage subsection. Name the link (e.g, 'PX4 UDP'), and set its type to 'UDP'. Listening Host is 14560, and Target Host is 127.0.0.1:14555.
+  2. Set up the necessary communication link. Go to File->Manage Communication Links, and click 'Add'. We are going to connect to the telemetry data used by MAVROS using its built-in UDP bridge as explained in the BebopS Fixed-wing Aircraft Usage section, point 3 of the HIL usage subsection. Name the link (e.g, 'PX4 UDP'), and set its type to 'UDP'. Listening Host is 14560, and Target Host is 127.0.0.1:14555.
 
   3. If you are connected to the Pixhawk (when the simulation and mavros are running), you can set the onboard parameters by going to the 'Analyze' menu and loading the correct .params file, clicking 'Set' and then 'Write (ROM)'. This will save the parameter values into the Pixhawk.
 

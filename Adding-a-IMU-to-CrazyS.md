@@ -1,4 +1,4 @@
-# Adding a IMU to CrazyS
+# Adding a IMU to BebopS
 
 ## Namespace and parent link
 namespace -> drone name

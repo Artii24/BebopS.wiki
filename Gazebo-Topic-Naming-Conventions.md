@@ -8,7 +8,7 @@ A tilde (`~`) in the topic name is shorthand for the default world. This normall
 
 # Conventions For rotors_simulator Plugins
 
-All topics published and subscribed to by CrazyS Gazebo plugins use the default namespace (i.e. they create a node with `myNode.Init()`, without passing in a string). This usually defaults to the `/gazebo/default/` namespace.
+All topics published and subscribed to by BebopS Gazebo plugins use the default namespace (i.e. they create a node with `myNode.Init()`, without passing in a string). This usually defaults to the `/gazebo/default/` namespace.
 
 Model plugins always prepend topic names with a unique name for the model. Note that this is **not the `model_` string which gets passed into the `Load()` method** of a plugin! Instead, a unique name is provided by the `robotNamespace` parameter from the SDF file. This is obtained through the following code:
 
