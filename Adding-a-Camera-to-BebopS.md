@@ -5,7 +5,7 @@ ${camera}_link -> Camera body frame defined w.r.t parent
 ${camera}_optical_link -> Camera optical frame rpy="${-pi/2} 0 ${-pi/2}" w.r.t ${camera}_link.
 
 
-Calibration files usually use the transformation between IMU and the _optical_link. Use a static tf publisher or the joint state publisher in Gazebo to get to know this transformation.
+Calibration files usually use the transformation between IMU and the `_optical_link`. Use a static tf publisher or the joint state publisher in Gazebo to get to know this transformation.
 
 ## Using the Camera Macro
 
