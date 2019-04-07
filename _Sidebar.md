@@ -2,8 +2,9 @@
 
 **How to add**
 * [[Adding a Camera to BebopS]]
-* [[Adding a custom wind field to your world]]
-* [[Adding a IMU to BebopS]]
+* [[Adding a Custom wind field to your world]]
+* [[Adding an IMU to BebopS]]
+* [[Adding an 1D Laser]]
 
 **How to create**
 * [[Creating ROS Plugins for Gazebo]]
