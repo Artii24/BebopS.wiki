@@ -17,7 +17,6 @@
 * [[Generate your own Worlds]]
 
 **How to set**
-* [[Setting up BebopS as Fixed Wing HiL Simulation (Pixhawk, Mavros, Mavlink, QGC)]]
 * [[Setting up the BebopS Simulator]]
 
 **How to develop**
