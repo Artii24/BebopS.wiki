@@ -1,5 +1,3 @@
-## How to generate your own worlds
-
 There are several ways to generate your own worlds:
 * generate worlds by using [heightmaps](https://github.com/gsilano/BebopS/wiki/Generate-large-terrains-for-worlds), or
 * you can generate worlds from within Gazebo (using drag and drop of objects or using the building editor), or 
