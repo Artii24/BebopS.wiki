@@ -1,4 +1,3 @@
-# Extended Wind Plugin
 The existing wind plugin in BebopS has been extended to allow the use of a custom, static wind field for a given world. This is done by enabling the wind plugin macro in the aircraft base file (e.g., `techpod_base.xacro`, which is found in `BebopS/rotors_description/urdf`), and feeding it the correct parameters and files. The wind grid and values are generated using the fw_planning wind field downscaling model, and are saved in a text file read by the plugin.
 
 
