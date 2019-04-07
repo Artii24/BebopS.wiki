@@ -42,27 +42,55 @@ As shown in this [video](https://youtu.be/ZPyMnu7A11s), the communication betwee
 Below the launch code (specifically the ```crazyflie_without_controller.launch```) employed to link Matlab/Simulink with ROS and Gazebo, is reported. Such code starts the server (Gazebo) that simulates the Crazyflie dynamics and sensors. Then, Gazebo goes in standby waiting for the Simulink scheme implementing the controller (the files reported in the Section [Examples Controller](#Examples-Controller)). It will be in charge to run and pause the physical engine computations in order to simulate the controlled scenario.
 
 ```
-<launch>
-<arg name="mav_name" default="crazyflie2"/>
-<arg name="world_name" default="basic"/>
-<arg name="enable_logging" default="false" />
-<arg name="enable_ground_truth" default="true" />
-<arg name="enable_state_estimator" default="false" />
-<arg name="log_file" default="$(arg mav_name)" />
-<arg name="paused" value="true"/>
-<arg name="debug" default="false"/>
-<arg name="gui" default="true"/>
-<arg name="verbose" default="false"/>
+<?xml version="1.0"?>
 
-<env name="GAZEBO_MODEL_PATH" value="${GAZEBO_MODEL_PATH}:$(find rotors_gazebo)/models"/>
-<env name="GAZEBO_RESOURCE_PATH" value="${GAZEBO_RESOURCE_PATH}:$(find rotors_gazebo)/models"/>
-<include file="$(find gazebo_ros)/launch/empty_world.launch">
-    <arg name="world_name" value="$(find rotors_gazebo)/worlds/$(arg world_name)_crazyflie.world" />
-    <arg name="debug" value="$(arg debug)" />
-    <arg name="paused" value="$(arg paused)"/>
-    <arg name="gui" value="$(arg gui)" />
-    <arg name="verbose" value="$(arg verbose)"/>
-</include>
+<launch>
+    <arg name="name" default="bebop"/>
+    <arg name="x" default="0.0" />
+    <arg name="y" default="0.0" />
+    <arg name="z" default="0.0" />
+    <arg name="use_sim_time" default="true"/>
+    <arg name="world_name" default="basic"/>
+    <arg name="wind_force" default="0.25"/>
+    <arg name="wind_start" default="5.0"/>
+    <arg name="wind_duration" default="40.0"/>
+    <arg name="wind_direction_x" default="1.0"/>
+    <arg name="wind_direction_y" default="0.0"/>
+    <arg name="wind_direction_z" default="0.0"/>
+    <arg name="enable_odometry_sensor_with_noise" default="false"/>
+    <arg name="disable_odometry_sensor_with_noise" default="true"/>
+    <arg name="enable_ground_truth_sensor" default="false"/>
+    <arg name="enable_wind_plugin" default="false"/>
+    <arg name="enable_laser1D" default="false"/>
+    
+    <env name="GAZEBO_MODEL_PATH" value="${GAZEBO_MODEL_PATH}:$(find bebop_simulator)/models"/>
+    <env name="GAZEBO_RESOURCE_PATH" value="${GAZEBO_RESOURCE_PATH}:$(find bebop_simulator)/models"/>
+    <include file="$(find gazebo_ros)/launch/empty_world.launch">
+       <arg name="world_name" value="$(find bebop_simulator)/worlds/$(arg world_name).world" />
+    </include>
+
+    <!-- Launch UAV -->
+    <include file="$(find bebop_simulator)/launch/spawn_bebop.launch">
+       <arg name="name" value="$(arg name)" />
+       <arg name="x" value="$(arg x)"/>
+       <arg name="y" value="$(arg y)"/>
+       <arg name="z" value="$(arg z)"/>
+       <arg name="wind_force" value="$(arg wind_force)"/>
+       <arg name="wind_start" value="$(arg wind_start)"/>
+       <arg name="wind_duration" value="$(arg wind_duration)"/>
+       <arg name="wind_direction_x" value="$(arg wind_direction_x)"/>
+       <arg name="wind_direction_y" value="$(arg wind_direction_y)"/>
+       <arg name="wind_direction_z" value="$(arg wind_direction_z)"/>
+       <!-- The disable_odometry_sensor_with_noise will only become true if enable_odometry_sensor_with_noise will is false.
+       In this way, only one odometry sensor will be simulated: with or without noise. -->
+       <arg name="enable_odometry_sensor_with_noise" value="$(arg enable_odometry_sensor_with_noise)"/>
+       <param name="disable_odometry_sensor_with_noise" value="false" unless="$(arg enable_odometry_sensor_with_noise)" />
+       <arg name="disable_odometry_sensor_with_noise" value="$(arg disable_odometry_sensor_with_noise)"/>
+       <arg name="enable_ground_truth_sensor" value="$(arg enable_ground_truth_sensor)"/>
+       <arg name="enable_wind_plugin" value="$(arg enable_wind_plugin)"/>
+       <arg name="enable_laser1D" value="$(arg enable_laser1D)"/>
+    </include>
+
 </launch>
 ```
 
