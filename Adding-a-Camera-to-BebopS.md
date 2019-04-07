@@ -1,5 +1,3 @@
-# Adding a Camera to BebopS
-
 ## Camera Coordinate Frames
 ${camera}_link -> Camera body frame defined w.r.t parent  
 ${camera}_optical_link -> Camera optical frame rpy="${-pi/2} 0 ${-pi/2}" w.r.t ${camera}_link.
