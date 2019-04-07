@@ -1,4 +1,3 @@
-# Gazebo
 ## Installation
 Gazebo version 7.x gets directly installed with the `ros-kinetic-desktop-full` package.
 If you want a more recent version you can install it directly according to the documentation on:
