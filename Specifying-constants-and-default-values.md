@@ -1,4 +1,4 @@
-# Constants
+## Constants
 Constants should be specified outside a class or struct in the **header** file with the following naming convention.
 
 ```C++
@@ -15,7 +15,7 @@ class SomeClass {};
 }
 ```
 
-# Default Values
+## Default Values
 Default values should be constructed of constants initialized in the constructor as follows.
 
 ```C++
