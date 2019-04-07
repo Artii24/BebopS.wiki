@@ -25,4 +25,4 @@ The second stage will be held at the conference venue, using the Parrot Bebop 2 
 
 The winner of the competition is team **Crobots** from the Faculty of Electrical Engineering and Computing, University of Zagreb. The team members were: Filip Zorić, Bojan Spahija, and Lovro Marković. The second prize has been won by the **Teamsannio** team from the Faculty of Electronical Engineering for the Automation and Telecomunication, University of Sannio.
 
-![](Teamsannio_Zadar.jpg)
+![MED18_Industrial_Challenge, Teamsannio](https://github.com/gsilano/BebopS/wiki/images/Teamsannio_Zadar.jpg)
