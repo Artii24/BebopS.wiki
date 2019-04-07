@@ -99,5 +99,5 @@ In brief, the plugin works in distinct steps:
     iv. Publish the wind velocity in a wind speed message.
 
 ## Interpolation scheme
-![Interpolation](https://github.com/gsilano/BebopS/wiki/img/interpolation.png)
+![Interpolation](https://github.com/gsilano/BebopS/wiki/images/interpolation.png)
 
