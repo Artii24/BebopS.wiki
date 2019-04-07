@@ -30,3 +30,4 @@
 
 **More information**
 * [[Publications]]
+* [[International Competitions]]
