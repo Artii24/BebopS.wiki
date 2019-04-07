@@ -96,7 +96,7 @@ Below the launch code (specifically the ```bebop_without_controller.launch```) e
 
 ## Examples Controller
 
-[Here](https://github.com/gsilano/BebopS/wiki/files/RoboticsSystemToolboxExampleFile.rar) there is an example file showing how to use the Robotics System Toolbox to control the propellers angular velocity of a generic aircraft described in RotorS. Instead, [here](https://github.com/gsilano/BebopS/wiki/files/CrazyflieController_RST.rar) the scheme employed to interface Matlab/Simulink with Gazebo and to control the drone dynamics in the hovering example.
+[Here](https://github.com/gsilano/BebopS/wiki/files/RoboticsSystemToolboxExampleFile.rar) there is an example file (it was created in the [CrazyS](https://github.com/gsilano/CrazyS) repository for the Crazyflie 2.0 nano-quadricopter but can be used as a basis for each control scheme showing how to use the Robotics System Toolbox to control the propellers angular velocity of a generic aircraft described in RotorS. Instead, [here](https://github.com/gsilano/BebopS/wiki/files/CrazyflieController_RST.rar) the scheme employed to interface Matlab/Simulink with Gazebo and to control the drone dynamics in the hovering example.
 
 ## Tips and tricks when using Windows
 
