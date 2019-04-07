@@ -5,7 +5,7 @@
 If you are using this simulator within the research for your publication, please take a look at the [Publications](https://github.com/gsilano/BebopS/wiki/Publications) page.
 
 * Installation instructions of specific Gazebo versions and its ROS bindings can be found [here](https://github.com/gsilano/BebopS/wiki/Gazebo-and-Gazebo-Ros-Installation).
-* Installation instructions of the RotorS simulator can be found [here](https://github.com/gsilano/BebopS/wiki/Setting-up-the-BebopS-Simulator).
+* Installation instructions of the BebopS simulator can be found [here](https://github.com/gsilano/BebopS/wiki/Setting-up-the-BebopS-Simulator).
 
 # For Developers
 
