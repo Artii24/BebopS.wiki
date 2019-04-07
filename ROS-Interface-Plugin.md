@@ -1,8 +1,8 @@
-# Overview
+## Overview
 
 The ROS interface plugin (`gazebo_ros_interface_plugin.cpp/.hpp`) serves as a message communication interface between the Gazebo and ROS frameworks.
 
-# Connection Messages
+## Connection Messages
 
 Connection messages are the way of dynamically setting up Gazebo topic to ROS topic routing, and vice-versa.
 
