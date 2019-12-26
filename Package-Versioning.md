@@ -5,5 +5,5 @@ from: [here](http://answers.ros.org/question/60138/bloom-runtimeerror-two-packag
 
 Package versions convension:
 - `0.xx.xx` for ROS kinetic (gazebo7)
-- `1.xx.xx` for ROS lunar (gazebo7)
+- `1.xx.xx` for ROS kinetic (gazebo9)
 - `2.xx.xx` for ROS melodic (gazebo9)
