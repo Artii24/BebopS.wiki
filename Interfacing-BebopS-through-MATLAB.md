@@ -100,7 +100,7 @@ Below the launch code (specifically the ```bebop_without_controller.launch```) e
 
 ## Tips and tricks when using Windows
 
-**An unofficial procedure to install ROS custom messages without using the suitable add-ons**. First, download the messages from the [link](https://github.com/gsilano/BebopS/wiki/files/customMessages.rar) and extract the archive content in the Matlab workspace. Later, move into the folder:
+**An unofficial procedure to install ROS custom messages without using the suitable add-ons**. First, download the messages from the [link](https://github.com/gsilano/CrazyS/wiki/files/customMessages.rar) and [link](https://github.com/gsilano/CrazyS/wiki/files/jarFiles_MATLAB.rar) and extract the archive content in the Matlab workspace. Later, move into the folder:
 
 ```
 C\Users\$PCUserName\AppData\Roaming\MathWorks\MATLAB\$releaseSoftware,
