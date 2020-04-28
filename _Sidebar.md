@@ -12,6 +12,9 @@
 * [[Gazebo Topic Naming Conventions]]
 * [[ROS Interface Plugin]]
 
+**How to install**
+* [[BebopS on Arch Linux with ROS Melodic and Gazebo 10]]
+
 **How to generate**
 * [[Generate an octomap from your world]]
 * [[Generate your own Worlds]]
